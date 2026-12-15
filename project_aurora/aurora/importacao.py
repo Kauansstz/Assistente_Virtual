@@ -5,9 +5,10 @@ from information.cadastro_pessoa import (
 )
 from information.calculadora import Calculadora
 from information.solution import Solution
-
+from intencao import Interpretador
 from information.calendary import Calendary
 from information.sobre import About
+from executor import Executor
 from information.money import Money
 from information.climate import Climate
 from information.open_dock import OpenDock
