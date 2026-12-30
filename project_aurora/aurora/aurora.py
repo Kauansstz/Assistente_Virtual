@@ -1,7 +1,5 @@
-import os
 import json
-from time import sleep
-import importacao as imp
+from . import importacao as imp
 
 
 
