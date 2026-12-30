@@ -4,5 +4,11 @@
         "idade": 20,
         "email": "kauansantosdesouza45@gmail.com",
         "genero": "masculino"
+    },
+    {
+        "nome": "Kauan",
+        "idade": 21,
+        "email": "kauan@gmail.com",
+        "genero": "masculino"
     }
 ]
