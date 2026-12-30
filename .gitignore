@@ -6,3 +6,6 @@ response_speak.py
 executavel/
 setup.py
 t.py
+# Dados pessoais locais
+/info.json
+/project_aurora/aurora/dicionario/info.json
